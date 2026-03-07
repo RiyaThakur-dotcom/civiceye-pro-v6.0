@@ -186,3 +186,4 @@ def analytics(db:Session=Depends(get_db)):
     return{"total":len(cpts),"by_dept":by_dept,"by_level":by_level,
            "corruption_flags":sum(1 for c in cpts if c.corrupt),
            "blockchain_blocks":db.query(Block).count()}
+ 

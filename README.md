@@ -35,3 +35,4 @@ civiceye-v6/
 | Anjali Prajapat | AI & Research |
 | Ritik Joshi | UI/UX Design |
 | Sandeep Chauhan | Business & Pitch |
+ 
